@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9fafc;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+    margin-top: 50px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: #0078ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.success {
+    color: green;
+}
